@@ -1,0 +1,193 @@
+@import url("https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  font-family: Rokkitt;
+}
+
+.logovinylplaat {
+  width: 200px;
+  height: auto;
+}
+
+header {
+  display: flex;
+  margin-top: 2em;
+  margin-right: 2em;
+  font-size: 25px;
+  gap: 2em;
+}
+
+body {
+  background-color: rgb(232, 211, 173);
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 10em;
+  color: rgb(108, 63, 23);
+  padding: 0;
+  margin: 0;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+nav ul a:hover {
+  background-color: rgb(108, 63, 23);
+  color: rgb(232, 211, 173);
+  border-radius: 2px;
+}
+
+nav ul a {
+  display: flex;
+  text-decoration: none;
+  color: black;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+}
+
+.introductie {
+  display: flex;
+  flex-wrap: wrap;
+  background-image: url(achtergrondmerch.png);
+  margin-left: 65em;
+  margin-right: 10em;
+  justify-content: center;
+  align-items: center;
+}
+
+.merchknop a {
+  font-size: 23px;
+  margin-left: 4px;
+  display: flex;
+  background-color: rgb(108, 63, 23);
+  border-radius: 50px;
+  color: rgb(232, 211, 173);
+  padding: 10px 20px;
+  transition: 0.5s;
+  margin-top: 8.75em;
+  margin-bottom: 8.75em;
+}
+
+.merchknop a:hover {
+  display: flex;
+  background-color: rgb(232, 211, 173);
+  color: rgb(108, 63, 23);
+  border-radius: 2px;
+  border-radius: 25px;
+}
+
+iframe {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 8em;
+  margin-top: -450px;
+  margin-bottom: 5em;
+}
+
+h2 {
+  display: flex;
+  margin-left: 4em;
+  color: rgb(108, 63, 23);
+}
+
+.article-card {
+  display: flex;
+  justify-content: center; /* horizontaal centreren van de items binnen het vak */
+  background-color: rgb(108, 63, 23);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 1350px;
+  margin: auto;
+  margin-bottom: 4em;
+}
+
+.article-card img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px; /* ruimte tussen plaatje en tekst */
+  object-fit: cover; /* zorgt dat het plaatje netjes blijft */
+}
+
+.article-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.article-content h3 {
+  margin: 0;
+  font-size: 24px;
+  color: rgb(232, 211, 173);
+}
+
+.article-content h4 {
+  margin: 5px 0;
+  font-size: 18px;
+  color: rgb(232, 211, 173);
+}
+
+.article-content p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgb(232, 211, 173);
+}
+
+.overonsopmaak {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  background-color: rgb(108, 63, 23);
+  color: rgb(232, 211, 173);
+  margin-left: 4.5em;
+  margin-right: 4.5em;
+  margin-bottom: 2em;
+  border-width: 10px;
+  border-radius: 5px;
+  font-size: 20px;
+  padding-left: 2em;
+  padding-right: 2em;
+}
+
+.logofooter img {
+  display: flex;
+  width: 200px;
+  height: auto;
+  align-items: center;
+  margin-left: 5em;
+}
+
+.beschrijvingfooter {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  color: rgb(232, 211, 173);
+
+  margin-right: -0.5em;
+  margin-left: -1em;
+  margin-top: -11em;
+  margin-bottom: -2em;
+
+  border: 10px solid rgb(108, 63, 23);
+  padding-right: 5em;
+
+  background-color: rgb(108, 63, 23);
+}
+
+#contacttitel {
+  color: rgb(232, 211, 173);
+}
+
+.linksfooter a {
+  display: flex;
+  color: rgb(232, 211, 173);
+  flex-direction: column;
+  align-items: end;
+}
+
+.linksfooter li {
+  list-style-type: none;
+}
